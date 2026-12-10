@@ -29,9 +29,7 @@ We are a group of students and faculty at (mostly) the Department of Statistics 
 
 | Date | Speaker | Affiliation | Title |
 |------|---------|-------------|-------|
-| 11/18/2026 | Stephen Huan | Carnegie Mellon University | TBA |
-| 12/02/2026 | Nina Vesseron | CREST, ENSAE – Institut Polytechnique de Paris | TBA |
-| 12/09/2026 | Alex Kokot | University of Washington | TBA |
+| Spring 2027 (date TBA) | Alex Kokot | University of Washington | TBA |
 
 </div>
 </section>
@@ -39,6 +37,20 @@ We are a group of students and faculty at (mostly) the Department of Statistics 
 <section class="content-section past-talks-section" aria-labelledby="past-talks" markdown="1">
 <h2 id="past-talks">Past Talks</h2>
 <div class="section-body" markdown="1">
+
+### 12/02/2026 - Nina Vesseron - CREST, ENSAE – Institut Polytechnique de Paris ###
+**On the Wasserstein Geodesic Principal Component Analysis of probability measures**
+
+Many modern datasets have a distributional structure: each sample is better described as a probability distribution than as a point in Euclidean space. In this context, an important problem is to identify the main modes of variation in such datasets, that is, to extend principal component analysis (PCA) to the setting in which each sample is itself a probability distribution. Drawing on Otto–Wasserstein geometry, we formulate this problem as geodesic PCA: we seek geodesic curves in the space of probability measures that best capture the variability of the dataset by minimizing the sum of squared Wasserstein distances between the data distributions and these curves. We propose two algorithms to solve this problem. We first address the case of a collection of Gaussian distributions and show how to lift the computations to the space of invertible linear maps. For the more general setting of absolutely continuous probability measures, we leverage a novel approach to parameterizing geodesics in Wasserstein space with neural networks. Finally, we compare geodesic PCA with an alternative method called tangent PCA, highlighting the differences between the two methods through illustrative examples, and present applications to real-world datasets.
+
+
+### 11/18/2026 - Stephen Huan - Carnegie Mellon University ###
+**Mitigating error propagation in chaotic dynamics via inference-time noising: a view from backward sampling**
+
+Injecting noise at inference time is a popular heuristic for mitigating the amplification of errors in learned models of chaotic dynamics—yet quantifying the benefits in a principled manner remains poorly understood. We study this phenomenon in the tent map—a canonical chaotic dynamical system—and show that suitable noise injection converts small one-step prediction error into accurate predictions of the distributions of trajectories for arbitrarily long horizons. Precisely, we establish Wasserstein error bounds (under a normalized path metric) that are uniform in the forecast horizon and vanish as the prediction error decreases. In stark contrast, deterministic models can have uncontrolled Wasserstein error, even with arbitrarily small one-step prediction error.
+
+Of independent interest is a backward sampling representation of the stationary trajectory law: although the forward dynamics amplify perturbations exponentially with time, the reverse process has a time-independent Lipschitz constant. This representation allows us to construct couplings which control the distributional bias introduced by noise. Together, our results provide a rigorous setting in which inference-time stochasticity enables reliable distributional forecasting despite chaotic sensitivity. Joint work with Qiuhong (Anna) Wei and Andrej Risteski.
+
 
 ### 11/11/2026 - Yoonhaeng Hur - Columbia ###
 **Point Matching with Distance Profiles: Robustness, Clusters, and Extensions**
